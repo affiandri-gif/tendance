@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tendances UI Web & Mobile 2026</title>
+
+<style>
+:root {
+  --primary: #a855f7;
+  --accent: #f97316;
+  --dark: #0f0c29;
+  --card: rgba(255,255,255,0.08);
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  color: white;
+  scroll-behavior: smooth;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+header h1 {
+  font-size: 48px;
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+header p {
+  font-size: 18px;
+  opacity: 0.8;
+}
+
+/* SECTION */
+section {
+  padding: 60px 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+h2 {
+  margin-bottom: 30px;
+  font-size: 32px;
+  color: var(--primary);
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* CARD */
+.card {
+  backdrop-filter: blur(15px);
+  background: var(--card);
+  padding: 25px;
+  border-radius: 20px;
+  transition: 0.3s ease;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(168,85,247,0.5);
+}
+
+.card h3 {
+  color: var(--accent);
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 30px;
+  background: rgba(0,0,0,0.3);
+  margin-top: 40px;
+  font-size: 14px;
+}
+
+/* BUTTON */
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  border-radius: 30px;
+  background: linear-gradient(90deg, var(--primary), var(--accent));
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Tendances UI Web & Mobile 2026</h1>
+  <p>Design moderne • Expérience fluide • Interfaces intelligentes</p>
+  <a href="#tendances" class="btn">Découvrir</a>
+</header>
+
+<section id="tendances">
+  <h2> Tendances majeures</h2>
+  <div class="grid">
+
+    <div class="card">
+      <h3> Dark Mode Premium</h3>
+      <p>Mode sombre intelligent avec adaptation automatique selon l’utilisateur et l’heure.</p>
+    </div>
+
+    <div class="card">
+      <h3> Glassmorphism</h3>
+      <p>Effet verre flouté pour des interfaces élégantes et modernes.</p>
+    </div>
+
+    <div class="card">
+      <h3> Micro-interactions</h3>
+      <p>Animations subtiles au clic, hover et transitions pour rendre l’interface vivante.</p>
+    </div>
+
+    <div class="card">
+      <h3>Mobile First</h3>
+      <p>Conception pensée d’abord pour smartphone puis adaptée au web desktop.</p>
+    </div>
+
+    <div class="card">
+      <h3> Dégradés dynamiques</h3>
+      <p>Utilisation de couleurs vibrantes et dégradés personnalisés pour un branding fort.</p>
+    </div>
+
+    <div class="card">
+      <h3> UI Adaptative (AI)</h3>
+      <p>Interfaces qui s’adaptent aux comportements et préférences utilisateurs.</p>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  © 2026 - Mini site UI/UX par Sephora 
+</footer>
+
+</body>
+</html>
